@@ -6,6 +6,7 @@ AdultHideout is designed to stay simple on first launch while offering deeper co
 
 ## Start here
 
+- [Installation](Installation)
 - [Website menu and filters](Website-Menu-and-Filters)
 - [Global Search](Global-Search)
 - [Vault and offline videos](Vault-and-Offline-Videos)

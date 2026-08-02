@@ -1,6 +1,7 @@
 ## AdultHideout
 
 - [Home](Home)
+- [Installation](Installation)
 - [Website Menu and Filters](Website-Menu-and-Filters)
 - [Global Search](Global-Search)
 - [Vault and Offline Videos](Vault-and-Offline-Videos)
