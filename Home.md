@@ -2,7 +2,7 @@
 
 AdultHideout is designed to stay simple on first launch while offering deeper controls when you need them. This Wiki covers the features that are easy to miss in normal use.
 
-![AdultHideout main menu in Kodi Estuary](https://raw.githubusercontent.com/wiki/Vashiel/repository.adulthideout/images/estuary-main-menu-english.png)
+![AdultHideout website wall in Kodi Estuary](https://raw.githubusercontent.com/wiki/Vashiel/repository.adulthideout/images/estuary-main-menu-wall-english.png)
 
 ## Start here
 
