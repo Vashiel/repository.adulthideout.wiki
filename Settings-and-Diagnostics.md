@@ -2,7 +2,7 @@
 
 AdultHideout groups settings by purpose so the interface remains usable despite the large number of supported websites.
 
-![General settings](images/estuary-settings-general-english.png)
+![General settings](https://raw.githubusercontent.com/wiki/Vashiel/repository.adulthideout/images/estuary-settings-general-english.png)
 
 ## Main sections
 

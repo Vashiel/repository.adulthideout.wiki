@@ -2,7 +2,7 @@
 
 AdultHideout is optimized for Kodi's standard Estuary skin, but it also provides optional entry points for advanced skins such as Arctic Fuse 3.
 
-![Skin Integration settings](images/estuary-settings-skin-integration-english.png)
+![Skin Integration settings](https://raw.githubusercontent.com/wiki/Vashiel/repository.adulthideout/images/estuary-settings-skin-integration-english.png)
 
 ## Website Collections
 

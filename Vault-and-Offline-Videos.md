@@ -2,7 +2,7 @@
 
 Vault is AdultHideout's personal video organizer. It stores references to videos without downloading them and supports separate collections for different interests or workflows.
 
-![Empty Vault](images/estuary-vault-english.png)
+![Empty Vault](https://raw.githubusercontent.com/wiki/Vashiel/repository.adulthideout/images/estuary-vault-english.png)
 
 ## Vault basics
 

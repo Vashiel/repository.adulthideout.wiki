@@ -6,7 +6,7 @@ The main menu can be adapted without hiding features behind dozens of settings.
 
 Open the context menu on any website to access website-wide controls.
 
-![Website context menu](images/estuary-website-context-english.png)
+![Website context menu](https://raw.githubusercontent.com/wiki/Vashiel/repository.adulthideout/images/estuary-website-context-english.png)
 
 - **Sort websites** changes the order of the complete website directory.
 - **Filter websites** limits the directory by content or site type.
@@ -16,7 +16,7 @@ Open the context menu on any website to access website-wide controls.
 
 ## Sorting
 
-![Website sorting choices](images/estuary-website-sort-english.png)
+![Website sorting choices](https://raw.githubusercontent.com/wiki/Vashiel/repository.adulthideout/images/estuary-website-sort-english.png)
 
 - **A-Z** and **Z-A** sort by display name.
 - **Newest Websites** uses the first AdultHideout release in which each source appeared. It does not rely on unreliable file timestamps.
@@ -24,7 +24,7 @@ Open the context menu on any website to access website-wide controls.
 
 ## Filtering
 
-![Website filters](images/estuary-website-filter-english.png)
+![Website filters](https://raw.githubusercontent.com/wiki/Vashiel/repository.adulthideout/images/estuary-website-filter-english.png)
 
 Select **All Websites** to reset every website filter. Content filters include general, trans, hentai/animation, JAV/Asian, Rule34, BDSM/fetish, live/cams and creator archives. Type filters can further narrow the list to tube sites, blogs, archives or live sources.
 

@@ -2,7 +2,7 @@
 
 Global Search searches several supported websites from one place and combines only playable video results.
 
-![Global Search menu without saved terms](images/estuary-global-search-english.png)
+![Global Search menu without saved terms](https://raw.githubusercontent.com/wiki/Vashiel/repository.adulthideout/images/estuary-global-search-english.png)
 
 ## Search modes
 

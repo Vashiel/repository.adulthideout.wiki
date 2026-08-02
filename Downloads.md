@@ -2,7 +2,7 @@
 
 AdultHideout includes a download queue, background progress display and a Download Manager.
 
-![Default download settings](images/estuary-settings-downloads-english.png)
+![Default download settings](https://raw.githubusercontent.com/wiki/Vashiel/repository.adulthideout/images/estuary-settings-downloads-english.png)
 
 ## First download
 
