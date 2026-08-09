@@ -14,6 +14,10 @@ AdultHideout is designed to stay simple on first launch while offering deeper co
 - [Settings and diagnostics](Settings-and-Diagnostics)
 - [Skin integration](Skin-Integration)
 
+## Support
+
+- [Reporting issues and uploading logs](Reporting-Issues-and-Uploading-Logs)
+
 ## A clean default
 
 AdultHideout starts with all website types visible, A-Z ordering, no saved search terms and optional integrations disabled. Features such as Website Collections, the persistent Download Manager entry and offline video folders only appear when you enable or use them.

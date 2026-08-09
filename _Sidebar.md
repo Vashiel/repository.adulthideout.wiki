@@ -8,3 +8,4 @@
 - [Downloads](Downloads)
 - [Settings and Diagnostics](Settings-and-Diagnostics)
 - [Skin Integration](Skin-Integration)
+- [Reporting Issues and Uploading Logs](Reporting-Issues-and-Uploading-Logs)
