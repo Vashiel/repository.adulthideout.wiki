@@ -53,7 +53,7 @@ Kodi logs can contain local usernames, folder names, device names and network pa
 
 **Device:** Fire TV Cube, Android TV 11  
 **Kodi:** 21.3  
-**AdultHideout:** 1.0.20  
+**AdultHideout:** 1.0.20.1  
 **Website:** Example Site  
 **Problem:** Listings load, but every video returns "Could not resolve stream."  
 **Reproducible:** Yes, after a Kodi restart  
