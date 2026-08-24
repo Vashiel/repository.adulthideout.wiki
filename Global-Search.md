@@ -14,6 +14,8 @@ Global Search searches several supported websites from one place and combines on
 
 Search history appears only after you perform a search. Results are cached so returning from playback does not repeat the entire network search. Additional result pages keep the same query and source selection.
 
+Results use deterministic relevance ranking, so close title matches appear ahead of loosely related entries. **Full Movies** applies a strict verified runtime of at least 70 minutes; entries without trustworthy runtime information are excluded instead of being presented as complete films.
+
 ## Useful workflow
 
 1. Choose a preset or a small source group.

@@ -22,6 +22,16 @@ plugin://plugin.video.adulthideout/?action=direct_search&query=SEARCH_TERM
 
 The endpoint returns video results directly, making it suitable for global-search providers and custom search widgets. Queries shorter than three characters are ignored.
 
+For a clean search inside one website, use:
+
+```text
+plugin://plugin.video.adulthideout/?mode=6&website=WEBSITE&action=direct_site_search&query=SEARCH_TERM
+```
+
+Replace `WEBSITE` with the AdultHideout module name. Both routes return playable video items without navigation entries such as Search, Categories or Next Page. Watchtower also exposes each result's thumbnail as poster, landscape and search fanart for skins such as Arctic Fuse 3.
+
+Star Finder, Smart Streams, their individual channels and Vault are normal Kodi plugin folders as well. They can therefore be selected as custom menu items or widgets without a separate skin-specific add-on.
+
 ## Suggested private-profile setup
 
 1. Create a separate password-protected Kodi profile.
