@@ -4,6 +4,7 @@
 - [Installation](Installation)
 - [Website Menu and Filters](Website-Menu-and-Filters)
 - [Global Search](Global-Search)
+- [Discovery and Continue Watching](Discovery-and-Continue-Watching)
 - [Star Finder](Star-Finder)
 - [Smart Streams](Smart-Streams)
 - [Vault and Offline Videos](Vault-and-Offline-Videos)

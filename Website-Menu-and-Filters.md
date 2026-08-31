@@ -29,3 +29,15 @@ Open the context menu on any website to access website-wide controls.
 Select **All Websites** to reset every website filter. Content filters include general, trans, hentai/animation, JAV/Asian, Rule34, BDSM/fetish, live/cams and creator archives. Type filters can further narrow the list to tube sites, blogs, archives or live sources.
 
 Filters only change the menu. They do not delete sources or settings.
+
+## Website views
+
+Website directories support **List**, **Poster**, **Wide List**, **Wall** and **Fanart**. Choose the preferred layout from a website's context menu. AdultHideout reapplies that choice after navigation and playback so Kodi's path-specific view memory does not unexpectedly replace it.
+
+Artwork availability still depends on the selected website and skin. Estuary is the reference interface, while compatible skins can also use the poster, landscape and fanart metadata supplied by AdultHideout.
+
+## Hidden and unavailable websites
+
+**Hide website** is useful for sources you do not want in the normal directory. Restore personal choices through **Settings > Websites > Manage hidden websites**.
+
+AdultHideout may also hide a temporarily unavailable source by default rather than leave a visibly broken folder in the main menu. Its module remains installed and can be enabled from the same manager for manual retesting.

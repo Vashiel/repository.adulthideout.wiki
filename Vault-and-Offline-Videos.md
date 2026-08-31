@@ -8,7 +8,7 @@ Vault is AdultHideout's personal video organizer. It stores references to videos
 
 - **New Collection** creates a named collection.
 - **Watch Later** is the default quick-save destination.
-- **Backup / Restore** exports or restores Vault data.
+- **Complete Backup / Restore** includes Vault, Website Collections, search history, custom presets, Continue Watching and safe preferences. Credentials, device-specific paths, caches and active download jobs are excluded.
 
 Videos can be added from supported result and listing context menus. Multi-select mode lets you mark several videos and send them to a collection in one operation. Missing or broken entries can be removed without affecting downloaded files.
 

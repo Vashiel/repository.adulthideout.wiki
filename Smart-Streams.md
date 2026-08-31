@@ -6,6 +6,8 @@ Smart Streams is a beta feature that builds continuous personal channels from Ad
 
 Use a prepared content channel, a performer stream or the custom generator. The generator can combine a search term, selected content and supported sources into a continuously refilled playlist. The Full Movies channel accepts only entries with a verified runtime of at least 70 minutes.
 
+Every explicit channel start creates a newly randomized session. Mega Shuffle derives its source pool from the currently enabled website catalog, so newly added sources do not require a manually updated fixed list.
+
 Smart Streams keeps preparing later entries while the current video plays. Failed or unavailable videos are skipped, duplicate entries still present in the playlist are not queued again, and successful transitions remain in fullscreen playback.
 
 ## What Beta means
